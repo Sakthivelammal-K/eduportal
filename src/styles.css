@@ -377,7 +377,7 @@ h2 {
 }
 
 
-/* ================= SIGNUP PAGE (PROFESSIONAL SAAS DESIGN SYSTEM) ================= */
+/* ================= APPLE-STYLE SIGNUP PAGE ================= */
 
 .auth-page {
     min-height: 100vh;
@@ -385,36 +385,37 @@ h2 {
     justify-content: center;
     align-items: center;
 
-    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display",
+        "SF Pro Text", ui-sans-serif, system-ui, sans-serif;
 
-    background: #f6f7fb;
+    background: radial-gradient(circle at top, #f5f5f7 0%, #e9e9ee 100%);
     position: relative;
     overflow: hidden;
 }
 
-/* SUBTLE LIGHT ORBS (MODERN MINIMAL STYLE) */
+/* SOFT APPLE LIGHT GLOW */
 .auth-page::before,
 .auth-page::after {
     content: "";
     position: absolute;
-    width: 600px;
-    height: 600px;
+    width: 700px;
+    height: 700px;
     border-radius: 50%;
-    filter: blur(160px);
-    opacity: 0.08;
+    filter: blur(180px);
+    opacity: 0.12;
     z-index: 0;
 }
 
 .auth-page::before {
-    background: #463de6;
-    top: -250px;
-    left: -250px;
+    background: #0071e3;
+    top: -300px;
+    left: -300px;
 }
 
 .auth-page::after {
-    background: #22c55e;
-    bottom: -250px;
-    right: -250px;
+    background: #34c759;
+    bottom: -300px;
+    right: -300px;
 }
 
 /* CENTER WRAPPER */
@@ -428,136 +429,137 @@ h2 {
     padding: 24px;
 }
 
-/* CARD (CLEAN ENTERPRISE STYLE) */
+/* APPLE CARD (VERY SOFT, NO HARSH BORDERS) */
 .auth-card {
     width: 100%;
-    max-width: 400px;
-    text-align: center;
+    max-width: 380px;
 
-    padding: 36px 32px;
+    padding: 38px 34px;
 
-    background: #ffffff;
-    border: 1px solid #e5e7eb;
-    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(20px);
+
+    border-radius: 20px;
 
     box-shadow:
-        0 10px 30px rgba(15, 23, 42, 0.08);
+        0 20px 60px rgba(0, 0, 0, 0.08);
 
-    animation: fadeUp 0.3s ease;
+    text-align: center;
+
+    animation: fadeUp 0.35s ease;
 }
 
 /* TITLE */
 .auth-card h2 {
-    font-size: 22px;
-    font-weight: 700;
-    color: #0f172a;
-
-    margin-bottom: 18px;
+    font-size: 24px;
+    font-weight: 600;
     letter-spacing: -0.02em;
+
+    color: #1d1d1f;
+
+    margin-bottom: 22px;
 }
 
-/* INPUTS */
+/* INPUTS (APPLE STYLE = VERY SOFT, NO HARD BORDERS) */
 .auth-card input {
     width: 93%;
-    padding: 12px 12px;
+    padding: 13px 14px;
 
     margin-bottom: 12px;
 
-    border-radius: 10px;
-    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
 
-    background: #fff;
-    color: #0f172a;
+    background: rgba(255, 255, 255, 0.9);
 
     font-size: 14px;
+    color: #1d1d1f;
 
     outline: none;
 
-    transition: all 0.15s ease;
+    transition: all 0.2s ease;
 }
 
-.auth-card select{
+.auth-card select {
     width: 100%;
-    padding: 12px 12px;
+    padding: 13px 14px;
 
     margin-bottom: 12px;
 
-    border-radius: 10px;
-    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
 
-    background: #fff;
-    color: #0f172a;
+    background: rgba(255, 255, 255, 0.9);
 
     font-size: 14px;
+    color: #1d1d1f;
 
     outline: none;
 
-    transition: all 0.15s ease;
+    transition: all 0.2s ease;
 }
 
-/* FOCUS (VERY IMPORTANT FOR PROFESSIONAL UX) */
+/* APPLE FOCUS */
 .auth-card input:focus,
 .auth-card select:focus {
-    border-color: #4f46e5;
-    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+    border-color: rgba(0, 113, 227, 0.6);
+    box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.15);
 }
 
-/* BUTTON (MODERN SAAS PRIMARY ACTION) */
+/* BUTTON (APPLE BLUE SIGNATURE STYLE) */
 .auth-card button {
     width: 100%;
-    padding: 12px;
+    padding: 13px;
 
     border: none;
-    border-radius: 10px;
+    border-radius: 12px;
 
-    background: #2334f5;
-    color: #ffffff;
+    background: #0071e3;
+    color: #fff;
 
-    font-size: 14px;
-    font-weight: 600;
+    font-size: 15px;
+    font-weight: 500;
 
     cursor: pointer;
 
-    transition: all 0.15s ease;
+    transition: all 0.2s ease;
 
-    box-shadow: 0 8px 18px rgba(79, 70, 229, 0.25);
+    box-shadow: 0 10px 25px rgba(0, 113, 227, 0.25);
 }
 
 .auth-card button:hover {
-    background: #383ab0;
+    background: #0077ed;
     transform: translateY(-1px);
-    box-shadow: 0 12px 24px rgba(79, 70, 229, 0.28);
+    box-shadow: 0 14px 30px rgba(0, 113, 227, 0.28);
 }
 
 .auth-card button:active {
     transform: scale(0.98);
 }
 
-/* FOOTER */
+/* FOOTER (MINIMAL APPLE STYLE) */
 .signup-footer {
-    margin-top: 14px;
+    margin-top: 16px;
     font-size: 13px;
-    color: #64748b;
+    color: #6e6e73;
     text-align: center;
 }
 
 .signup-footer span {
-    color: #4f46e5;
+    color: #0071e3;
     font-weight: 500;
     cursor: pointer;
-    transition: color 0.15s ease;
 }
 
 .signup-footer span:hover {
-    color: #312e81;
     text-decoration: underline;
 }
 
-/* ANIMATION */
+/* ANIMATION (VERY SUBTLE) */
 @keyframes fadeUp {
     from {
         opacity: 0;
-        transform: translateY(6px);
+        transform: translateY(8px);
     }
     to {
         opacity: 1;
@@ -569,7 +571,7 @@ h2 {
 @media (max-width: 480px) {
     .auth-card {
         padding: 26px;
-        border-radius: 12px;
+        border-radius: 18px;
     }
 }
 /* ================= FORGOT PASSWORD - SAAS LEVEL DESIGN ================= */
