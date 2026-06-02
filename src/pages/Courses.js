@@ -1,12 +1,13 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 import { toast } from "react-toastify";
-
+import { useNavigate } from "react-router-dom";
 import Sidebar from "../components/Sidebar";
 import Navbar from "../components/Navbar";
 
 function Courses() {
 
+    const navigate = useNavigate();
     const [courses, setCourses] = useState([]);
     const [enrolledCourses, setEnrolledCourses] = useState([]);
     const [editCourse, setEditCourse] = useState(null);
@@ -245,25 +246,34 @@ function Courses() {
                             {/* TEACHER */}
                             {!isStudent && (
 
-                                <div className="course-actions">
+    <div className="course-actions">
 
-                                    <button
-                                        className="btn-primary"
-                                        onClick={() => openEdit(c)}
-                                    >
-                                        Edit
-                                    </button>
+        <button
+            className="btn-primary"
+            onClick={() => openEdit(c)}
+        >
+            Edit
+        </button>
 
-                                    <button
-                                        className="btn-danger"
-                                        onClick={() =>
-                                            deleteCourse(c.course_name)
-                                        }
-                                    >
-                                        Delete
-                                    </button>
+        <button
+            className="btn-danger"
+            onClick={() =>
+                deleteCourse(c.course_name)
+            }
+        >
+            Delete
+        </button>
 
-                                </div>
+        <button
+            className="btn-success"
+            onClick={() =>
+                navigate(`/course/${c._id}/lessons`)
+            }
+        >
+            Manage Lessons
+        </button>
+
+    </div>
                             )}
 
                         </div>

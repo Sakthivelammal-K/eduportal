@@ -291,13 +291,7 @@ function Dashboard() {
 
                                         <button
                                             className="view-course-btn"
-                                            onClick={() =>
-                                                navigate("/courses", {
-                                                    state: {
-                                                        courseId: c._id
-                                                    }
-                                                })
-                                            }
+                                            onClick={() => navigate(`/courses/${c._id}`)}
                                         >
                                             View Course
                                         </button>

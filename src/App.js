@@ -10,6 +10,8 @@ import Settings from "./pages/Settings";
 import Dashboard from "./pages/Dashboard";
 import Courses from "./pages/Courses";
 import AddCourse from "./pages/AddCourse";
+import CourseDetails from "./pages/CourseDetails";
+import ManageLessons from "./pages/ManageLessons";
 
 function App() {
     return (
@@ -53,6 +55,13 @@ function App() {
                     }
                 />
                 <Route path="/settings" element={<Settings />} />
+
+                <Route path="/courses/:id" element={<CourseDetails />} />
+
+                <Route
+    path="/course/:id/lessons"
+    element={<ManageLessons />}
+/>
 
                 <Route path="*" element={<h2 style={{ padding: "20px" }}>Page Not Found</h2>} />
 
